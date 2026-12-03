@@ -3,7 +3,7 @@
   "description": "Tunnel showcase pages for Symfony",
   "type": "library",
   "license": "MIT",
-  "version": "5.0.33",
+  "version": "5.0.34",
   "autoload": {
     "psr-4": {
       "Wexample\\SymfonyTunnelsDemo\\": "src/"
@@ -18,7 +18,7 @@
   "require": {
     "php": ">=8.5",
     "wexample/symfony-helpers": ">=19.3.0",
-    "wexample/symfony-loader": ">=28.1.0",
+    "wexample/symfony-loader": ">=29.0.0",
     "wexample/symfony-design-system": ">=54.0.0",
     "wexample/symfony-design-system-demo": ">=15.0.0",
     "wexample/symfony-routing": ">=2.3.0",
