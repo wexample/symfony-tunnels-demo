@@ -1,6 +1,6 @@
 # symfony-tunnels-demo
 
-Version: 5.0.51
+Version: 5.0.52
 
 Tunnel showcase pages for Symfony
 
