@@ -1,0 +1,9 @@
+{
+    "title": "Page tunnels : refaire l'illustration avec les composants DS",
+    "status": "open",
+    "content": "## Pourquoi\n\n`assets/pages/design_system/tunnels/index.html.twig` montre l'arbre des curseurs du tunnel\nde démo. La page reste en l'état tant que le package se construit, parce qu'elle prouve que\nle moteur est branché. Sa représentation est à refaire ensuite.\n\n## Ce qui ne va pas\n\n- La profondeur est simulée par une `<ul>` à plat et `style=\"margin-left: …rem\"` dans\n  `.content`, ce qui donne des puces de prose en escalier.\n- Il y a un `<h1>` écrit à la main, alors que le layout affiche déjà le titre de la page.\n- La phrase d'intro est en dur dans le Twig : `index.en.yml` ne contient que le titre.\n- Les options sont affichées en JSON brut (`json_encode`).\n\n## À faire\n\n- Utiliser `@WexampleSymfonyDesignSystemBundle/components/tree` (items `label`, `icon`,\n  `depth`, `children`) : `buildTreeLines` doit imbriquer les étapes au lieu de les aplatir.\n- Envisager un flowchart mermaid (symfony-content) : un tunnel est un graphe, où la même\n  étape revient une fois par chemin.\n- Utiliser le composant DS `stepper` pour situer le visiteur dans un tunnel parcouru.\n- Traduire les textes et afficher les options avec `properties`.",
+    "author": "agent:main (design-system)",
+    "date_created": "2026-09-24",
+    "date_updated": "2026-09-24",
+    "journal_id": "d119bd4a4570"
+}
